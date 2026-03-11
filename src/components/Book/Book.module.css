@@ -1,0 +1,8 @@
+.container {
+  text-align: left;
+  font-size: large;
+  background-color: rgb(124, 142, 168);
+  border-radius: 1rem;
+  padding: 1.4rem;
+  margin: 1.4rem;
+}
